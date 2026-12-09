@@ -1,19 +1,16 @@
-> 本文档汉化自 [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp)
+> 翻译自 [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp)
 
 <!-- MANPAGE: BEGIN EXCLUDED SECTION -->
 <div align="center">
 
 [![YT-DLP](https://raw.githubusercontent.com/yt-dlp/yt-dlp/master/.github/banner.svg)](#readme)
 
-[![Release version](https://img.shields.io/github/v/release/yt-dlp/yt-dlp?color=brightgreen&label=Download&style=for-the-badge)](#installation "安装")
+[![Release version](https://img.shields.io/github/v/release/yt-dlp/yt-dlp?color=brightgreen&label=Latest&style=for-the-badge)](#installation "安装")
+[![Python Version](https://img.shields.io/python/required-version-toml?tomlFilePath=https%3A%2F%2Fraw.githubusercontent.com%2Fyt-dlp%2Fyt-dlp%2Frefs%2Fheads%2Fmaster%2Fpyproject.toml&style=for-the-badge)](https://github.com/yt-dlp/yt-dlp/blob/master/pyproject.toml "Python 版本")
 [![PyPI](https://img.shields.io/badge/-PyPI-blue.svg?logo=pypi&labelColor=555555&style=for-the-badge)](https://pypi.org/project/yt-dlp "PyPI")
-[![Donate](https://img.shields.io/badge/_-Donate-red.svg?logo=githubsponsors&labelColor=555555&style=for-the-badge)](https://github.com/yt-dlp/yt-dlp/blob/master/Maintainers.md#maintainers "捐赠")
-[![Discord](https://img.shields.io/discord/807245652072857610?color=blue&labelColor=555555&label=&logo=discord&style=for-the-badge)](https://discord.gg/H5MNcFW63r "Discord")
-[![Supported Sites](https://img.shields.io/badge/-Supported_Sites-brightgreen.svg?style=for-the-badge)](https://github.com/yt-dlp/yt-dlp/blob/master/supportedsites.md "支持的网站")
-[![License: Unlicense](https://img.shields.io/badge/-Unlicense-blue.svg?style=for-the-badge)](https://github.com/yt-dlp/yt-dlp/blob/master/LICENSE "许可证")
-[![CI Status](https://img.shields.io/github/actions/workflow/status/yt-dlp/yt-dlp/core.yml?branch=master&label=Tests&style=for-the-badge)](https://github.com/yt-dlp/yt-dlp/actions "CI 状态")
+[![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?&logo=discord&logoColor=white&style=for-the-badge)](https://discord.gg/H5MNcFW63r "Discord")
+[![License: Unlicense](https://img.shields.io/badge/-Unlicense-red.svg?style=for-the-badge)](https://github.com/yt-dlp/yt-dlp/blob/master/LICENSE "许可证")
 [![Commits](https://img.shields.io/github/commit-activity/m/yt-dlp/yt-dlp?label=commits&style=for-the-badge)](https://github.com/yt-dlp/yt-dlp/commits "提交历史")
-[![Last Commit](https://img.shields.io/github/last-commit/yt-dlp/yt-dlp/master?label=&style=for-the-badge&display_timestamp=committer)](https://github.com/yt-dlp/yt-dlp/pulse/monthly "最后活动")
 
 </div>
 <!-- MANPAGE: END EXCLUDED SECTION -->
@@ -100,7 +97,7 @@ yt-dlp 是一个功能丰富的命令行音频/视频下载器，支持[数千�
 | 文件                                                                                   | 描述                                                                                                                       |
 | :------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------- |
 | [yt-dlp](https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp)             | 平台无关的 [zipimport](https://docs.python.org/3/library/zipimport.html) 二进制文件。需要 Python（推荐用于 **Linux/BSD**） |
-| [yt-dlp.exe](https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp.exe)     | Windows (Win8+) 独立 x64 二进制文件（推荐用于 **Windows**）                                                                |
+| [yt-dlp.exe](https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp.exe)     | Windows (Win10+) 独立 x64 二进制文件（推荐用于 **Windows**）                                                               |
 | [yt-dlp_macos](https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_macos) | 通用 MacOS (10.15+) 独立可执行文件（推荐用于 **MacOS**）                                                                   |
 
 #### 替代方案
@@ -116,11 +113,11 @@ yt-dlp 是一个功能丰富的命令行音频/视频下载器，支持[数千�
 | [yt-dlp_musllinux.zip](https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_musllinux.zip)                 | 未打包的 Linux (musl 1.2+) x86_64 可执行文件（无自动更新）    |
 | [yt-dlp_musllinux_aarch64](https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_musllinux_aarch64)         | Linux (musl 1.2+) 独立 aarch64 二进制文件                     |
 | [yt-dlp_musllinux_aarch64.zip](https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_musllinux_aarch64.zip) | 未打包的 Linux (musl 1.2+) aarch64 可执行文件（无自动更新）   |
-| [yt-dlp_x86.exe](https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_x86.exe)                             | Windows (Win8+) 独立 x86 (32 位) 二进制文件                   |
-| [yt-dlp_win_x86.zip](https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_win_x86.zip)                     | 未打包的 Windows (Win8+) x86 (32 位) 可执行文件（无自动更新） |
+| [yt-dlp_x86.exe](https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_x86.exe)                             | Windows (Win10+) 独立 x86 (32 位) 二进制文件                  |
+| [yt-dlp_win_x86.zip](https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_win_x86.zip)                     | 未打包的 Windows (Win10+) x86 (32 位) 可执行文件（无自动更新） |
 | [yt-dlp_arm64.exe](https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_arm64.exe)                         | Windows (Win10+) 独立 ARM64 二进制文件                        |
 | [yt-dlp_win_arm64.zip](https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_win_arm64.zip)                 | 未打包的 Windows (Win10+) ARM64 可执行文件（无自动更新）      |
-| [yt-dlp_win.zip](https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_win.zip)                             | 未打包的 Windows (Win8+) x64 可执行文件（无自动更新）         |
+| [yt-dlp_win.zip](https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_win.zip)                             | 未打包的 Windows (Win10+) x64 可执行文件（无自动更新）        |
 | [yt-dlp_macos.zip](https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_macos.zip)                         | 未打包的 MacOS (10.15+) 可执行文件（无自动更新）              |
 
 #### 其他
@@ -147,7 +144,7 @@ gpg --verify SHA2-512SUMS.sig SHA2-512SUMS
 
 最值得注意的是，PyInstaller 打包的可执行文件包含 GPLv3+ 许可的代码，因此组合作品采用 [GPLv3+](https://www.gnu.org/licenses/gpl-3.0.html) 许可。
 
-zipimport Unix 可执行文件 (`yt-dlp`) 包含来自 [`meriyah`](https://github.com/meriyah/meriyah) 的 [ISC](https://github.com/meriyah/meriyah/blob/main/LICENSE.md) 许可代码和来自 [`astring`](https://github.com/davidbonnet/astring) 的 [MIT](https://github.com/davidbonnet/astring/blob/main/LICENSE) 许可代码。
+zipimport Unix 可执行文件 (`yt-dlp`) 和发布压缩包 (`yt-dlp.tar.gz`) 包含来自 [`meriyah`](https://github.com/meriyah/meriyah) 的 [ISC](https://github.com/meriyah/meriyah/blob/main/LICENSE.md) 许可代码和来自 [`astring`](https://github.com/davidbonnet/astring) 的 [MIT](https://github.com/davidbonnet/astring/blob/main/LICENSE) 许可代码。
 
 详情请参阅 [THIRD_PARTY_LICENSES.txt](https://github.com/yt-dlp/yt-dlp/blob/master/THIRD_PARTY_LICENSES.txt)。
 
@@ -167,11 +164,11 @@ git 仓库、源代码压缩包 (`yt-dlp.tar.gz`)、PyPI 源代码分发和 PyPI
 
 <a id="update-channels"></a>
 
-目前二进制文件有三个发布渠道：`stable`（稳定版）、`nightly`（每日构建版）和 `master`（主分支版）。
+目前二进制文件有三个发布渠道：`stable`、`nightly` 和 `master`。
 
-* `stable` 是默认渠道，其许多更改已经过 `nightly` 和 `master` 渠道用户的测试。
-* `nightly` 渠道计划在每天 UTC 午夜左右构建发布，作为项目新补丁和更改的快照。这是 yt-dlp **普通用户的推荐渠道**。`nightly` 发布版本可从 [yt-dlp/yt-dlp-nightly-builds](https://github.com/yt-dlp/yt-dlp-nightly-builds/releases) 获取，或作为 `yt-dlp` PyPI 包的开发版本（可以使用 pip 的 `--pre` 标志安装）。
-* `master` 渠道提供在每次推送到主分支后构建的发布版本，这些版本将包含最新的修复和添加，但也可能更容易出现回归问题。它们可从 [yt-dlp/yt-dlp-master-builds](https://github.com/yt-dlp/yt-dlp-master-builds/releases) 获取。
+* `stable` 是默认渠道，提供按（大致）月度计划发布的版本。虽然它被称为 `stable`，是因为其中许多更改已经过 `nightly` 或 `master` 渠道用户的测试，但最新的 `stable` 版本通常已经"过时"，并且容易因外部变化（即网站端更改导致 yt-dlp 失效）而出现问题。
+* `nightly` 渠道会在代码库发生更改的当天、UTC 午夜前不久发布版本。该渠道作为项目开发进展的快照，是 yt-dlp **普通用户的推荐渠道**。`nightly` 发布版本可从 [yt-dlp/yt-dlp-nightly-builds](https://github.com/yt-dlp/yt-dlp-nightly-builds/releases) 获取，或作为 `yt-dlp` PyPI 包的开发版本（可以使用 pip 的 `--pre` 标志安装）。
+* `master` 渠道提供每次推送到主分支后发布的"金丝雀"版本。该渠道始终提供最新的修复和功能，但也可能更容易出现错误或回归问题。`master` 发布版本可从 [yt-dlp/yt-dlp-master-builds](https://github.com/yt-dlp/yt-dlp-master-builds/releases) 获取。
 
 使用 `--update`/`-U` 时，发布二进制文件只会更新到其当前渠道。
 `--update-to CHANNEL` 可用于在有新版本可用时切换到不同的渠道。`--update-to [CHANNEL@]TAG` 也可用于升级或降级到渠道中的特定标签。
@@ -198,7 +195,7 @@ python -m pip install -U --pre "yt-dlp[default]"
 您可以通过在命令或配置文件中添加 `--no-update` 来抑制此警告。
 
 ## 依赖
-支持 Python 3.10+ (CPython) 和 3.11+ (PyPy) 版本。其他版本和实现可能无法正常工作。
+支持 Python 3.11+ (CPython 和 PyPy) 版本。其他版本和实现可能无法正常工作。
 
 <!-- Python 3.5+ uses VC++14 and it is already embedded in the binary created
 <!x-- https://www.microsoft.com/en-us/download/details.aspx?id=26999 --x>
@@ -211,7 +208,7 @@ On Windows, [Microsoft Visual C++ 2010 SP1 Redistributable Package (x86)](https:
 
 * [**ffmpeg** 和 **ffprobe**](https://www.ffmpeg.org) - 用于[合并单独的视频和音频文件](#format-selection)以及各种[后处理](#post-processing-options)任务所必需。许可证[取决于构建版本](https://www.ffmpeg.org/legal.html)
 
-    ffmpeg 中存在一些错误，在与 yt-dlp 一起使用时会导致各种问题。由于 ffmpeg 是如此重要的依赖项，我们在 [yt-dlp/FFmpeg-Builds](https://github.com/yt-dlp/FFmpeg-Builds) 提供了[自定义构建版本](https://github.com/yt-dlp/FFmpeg-Builds#ffmpeg-static-auto-builds)，其中包含针对这些问题的补丁。有关这些构建版本解决的具体问题的详细信息，请参阅[自述文件](https://github.com/yt-dlp/FFmpeg-Builds#patches-applied)
+    ffmpeg 中存在一些错误，在与 yt-dlp 一起使用时会导致各种问题。由于 ffmpeg 是如此重要的依赖项，我们在 [yt-dlp/FFmpeg-Builds](https://github.com/yt-dlp/FFmpeg-Builds) 提供了自己的构建版本。过去，这些构建版本会应用补丁以修复 yt-dlp 用户的常见问题，但目前我们的构建版本与上游 ffmpeg 等效。有关详细信息，请参阅[自述文件](https://github.com/yt-dlp/FFmpeg-Builds#patches-applied)
 
     **重要提示**：您需要的是 ffmpeg *二进制文件*，**不是**[同名的 Python 包](https://pypi.org/project/ffmpeg)
 
@@ -250,7 +247,6 @@ On Windows, [Microsoft Visual C++ 2010 SP1 Redistributable Package (x86)](https:
 ### 已弃用
 
 * [**rtmpdump**](http://rtmpdump.mplayerhq.hu) - 用于下载 `rtmp` 流。可以使用 `--downloader ffmpeg` 代替 ffmpeg。采用 [GPLv2+](http://rtmpdump.mplayerhq.hu) 许可
-* [**mplayer**](http://mplayerhq.hu/design7/info.html) 或 [**mpv**](https://mpv.io) - 用于下载 `rstp`/`mms` 流。可以使用 `--downloader ffmpeg` 代替 ffmpeg。采用 [GPLv2+](https://github.com/mpv-player/mpv/blob/master/Copyright) 许可
 
 要使用或重新分发依赖项，您必须同意其各自的许可条款。
 
@@ -281,7 +277,7 @@ python -m bundle.pyinstaller
 **重要提示**：直接运行 `pyinstaller` **而不是**使用 `python -m bundle.pyinstaller` **不是**官方支持的。这可能无法正常工作。
 
 ### 平台无关二进制文件 (UNIX)
-您需要构建工具 `python` (3.10+)、`zip`、`make` (GNU)、`pandoc`\* 和 `pytest`\*。
+您需要构建工具 `python` (3.11+)、`zip`、`make` (GNU)、`pandoc`\* 和 `pytest`\*。
 
 安装这些后，只需运行 `make`。
 
@@ -1133,7 +1129,7 @@ machine twitch login my_twitch_account_name password my_twitch_password
 
 例如，要使用存储为 `.authinfo.gpg` 的加密 `.netrc` 文件
 ```
-yt-dlp --netrc-cmd 'gpg --decrypt ~/.authinfo.gpg' 'https://www.youtube.com/watch?v=BaW_jenozKc'
+yt-dlp --netrc-cmd 'gpg --decrypt ~/.authinfo.gpg' 'https://www.youtube.com/watch?v=YE7VzlLtp-4'
 ```
 
 
@@ -1323,7 +1319,7 @@ yt-dlp --netrc-cmd 'gpg --decrypt ~/.authinfo.gpg' 'https://www.youtube.com/watc
  - `name` (string)：最小类别的友好名称
  - `type` (string)：章节的 [SponsorBlock 操作类型](https://wiki.sponsor.ajay.app/w/Types#Action_Type)
 
-上述每个序列在输出模板中引用时，将被与序列名称对应的实际值替换。例如，对于 `-o %(title)s-%(id)s.%(ext)s` 和标题为 `yt-dlp test video` 且 ID 为 `BaW_jenozKc` 的 mp4 视频，这将导致在当前目录中创建一个 `yt-dlp test video-BaW_jenozKc.mp4` 文件。
+上述每个序列在输出模板中引用时，将被与序列名称对应的实际值替换。例如，对于 `-o %(title)s-%(id)s.%(ext)s` 和标题为 `yt-dlp test video` 且 ID 为 `YE7VzlLtp-4` 的 mp4 视频，这将导致在当前目录中创建一个 `yt-dlp test video-YE7VzlLtp-4.mp4` 文件。
 
 **注意**：某些序列不能保证存在，因为它们取决于特定提取器获得的元数据。此类序列将用 `--output-na-placeholder` 提供的占位符值替换（默认为 `NA`）。
 
@@ -1342,14 +1338,14 @@ yt-dlp --netrc-cmd 'gpg --decrypt ~/.authinfo.gpg' 'https://www.youtube.com/watc
 #### 输出模板示例
 
 ```bash
-$ yt-dlp --print filename -o "test video.%(ext)s" BaW_jenozKc
+$ yt-dlp --print filename -o "test video.%(ext)s" ptd1NN40vMw
 test video.webm    # 具有正确扩展名的字面名称
 
-$ yt-dlp --print filename -o "%(title)s.%(ext)s" BaW_jenozKc
-youtube-dl test video ''_ä↭𝕐.webm    # 各种奇怪的字符
+$ yt-dlp --print filename -o "%(title)s.%(ext)s" ptd1NN40vMw
+To'y!🤯😂🤦🏻‍♂️.webm    # 各种奇怪的字符
 
-$ yt-dlp --print filename -o "%(title)s.%(ext)s" BaW_jenozKc --restrict-filenames
-youtube-dl_test_video_.webm    # 受限的文件名
+$ yt-dlp --print filename -o "%(title)s.%(ext)s" ptd1NN40vMw --restrict-filenames
+To_y.webm    # 受限的文件名
 
 # 将 YouTube 播放列表视频下载到按播放列表中视频顺序索引的单独目录中
 $ yt-dlp -o "%(playlist)s/%(playlist_index)s - %(title)s.%(ext)s" "https://www.youtube.com/playlist?list=PLwiyx1dc3P2JR9N8gQaQN_BCvlSlap7re"
@@ -1358,7 +1354,7 @@ $ yt-dlp -o "%(playlist)s/%(playlist_index)s - %(title)s.%(ext)s" "https://www.y
 $ yt-dlp -o "%(upload_date>%Y)s/%(title)s.%(ext)s" "https://www.youtube.com/playlist?list=PLwiyx1dc3P2JR9N8gQaQN_BCvlSlap7re"
 
 # 使用 " - " 分隔符为播放列表索引添加前缀，但仅当可用时
-$ yt-dlp -o "%(playlist_index&{} - |)s%(title)s.%(ext)s" BaW_jenozKc "https://www.youtube.com/user/TheLinuxFoundation/playlists"
+$ yt-dlp -o "%(playlist_index&{} - |)s%(title)s.%(ext)s" YE7VzlLtp-4 "https://www.youtube.com/user/TheLinuxFoundation/playlists"
 
 # 下载 YouTube 频道/用户的所有播放列表，将每个播放列表保存在单独目录中：
 $ yt-dlp -o "%(uploader)s/%(playlist)s/%(playlist_index)s - %(title)s.%(ext)s" "https://www.youtube.com/user/TheLinuxFoundation/playlists"
@@ -1371,13 +1367,13 @@ $ yt-dlp -P "C:/MyVideos" -o "%(series)s/%(season_number)s - %(season)s/%(episod
 
 # 将视频下载为 "C:\MyVideos\uploader\title.ext"，字幕下载为 "C:\MyVideos\subs\uploader\title.ext"
 # 并将所有临时文件放在 "C:\MyVideos\tmp" 中
-$ yt-dlp -P "C:/MyVideos" -P "temp:tmp" -P "subtitle:subs" -o "%(uploader)s/%(title)s.%(ext)s" BaW_jenozKc --write-subs
+$ yt-dlp -P "C:/MyVideos" -P "temp:tmp" -P "subtitle:subs" -o "%(uploader)s/%(title)s.%(ext)s" YE7VzlLtp-4 --write-subs
 
 # 将视频下载为 "C:\MyVideos\uploader\title.ext"，字幕下载为 "C:\MyVideos\uploader\subs\title.ext"
-$ yt-dlp -P "C:/MyVideos" -o "%(uploader)s/%(title)s.%(ext)s" -o "subtitle:%(uploader)s/subs/%(title)s.%(ext)s" BaW_jenozKc --write-subs
+$ yt-dlp -P "C:/MyVideos" -o "%(uploader)s/%(title)s.%(ext)s" -o "subtitle:%(uploader)s/subs/%(title)s.%(ext)s" YE7VzlLtp-4 --write-subs
 
 # 将正在下载的视频流式传输到 stdout
-$ yt-dlp -o - BaW_jenozKc
+$ yt-dlp -o - YE7VzlLtp-4
 ```
 
 # 格式选择
@@ -1931,7 +1927,7 @@ yt-dlp 尽最大努力成为一个优秀的命令行程序，因此应该可以�
 ```python
 from yt_dlp import YoutubeDL
 
-URLS = ['https://www.youtube.com/watch?v=BaW_jenozKc']
+URLS = ['https://www.youtube.com/watch?v=YE7VzlLtp-4']
 with YoutubeDL() as ydl:
     ydl.download(URLS)
 ```
@@ -1948,7 +1944,7 @@ with YoutubeDL() as ydl:
 import json
 import yt_dlp
 
-URL = 'https://www.youtube.com/watch?v=BaW_jenozKc'
+URL = 'https://www.youtube.com/watch?v=YE7VzlLtp-4'
 
 # ℹ️ 有关可用选项和公共函数的列表，请参阅 help(yt_dlp.YoutubeDL)
 ydl_opts = {}
@@ -1977,7 +1973,7 @@ print('Some videos failed to download' if error_code
 ```python
 import yt_dlp
 
-URLS = ['https://www.youtube.com/watch?v=BaW_jenozKc']
+URLS = ['https://www.youtube.com/watch?v=YE7VzlLtp-4']
 
 ydl_opts = {
     'format': 'm4a/bestaudio/best',
@@ -1997,7 +1993,7 @@ with yt_dlp.YoutubeDL(ydl_opts) as ydl:
 ```python
 import yt_dlp
 
-URLS = ['https://www.youtube.com/watch?v=BaW_jenozKc']
+URLS = ['https://www.youtube.com/watch?v=YE7VzlLtp-4']
 
 def longer_than_a_minute(info, *, incomplete):
     """仅下载长于一分钟的视频（或持续时间未知的视频）"""
@@ -2018,7 +2014,7 @@ with yt_dlp.YoutubeDL(ydl_opts) as ydl:
 ```python
 import yt_dlp
 
-URLS = ['https://www.youtube.com/watch?v=BaW_jenozKc']
+URLS = ['https://www.youtube.com/watch?v=YE7VzlLtp-4']
 
 class MyLogger:
     def debug(self, msg):
@@ -2059,7 +2055,7 @@ with yt_dlp.YoutubeDL(ydl_opts) as ydl:
 ```python
 import yt_dlp
 
-URLS = ['https://www.youtube.com/watch?v=BaW_jenozKc']
+URLS = ['https://www.youtube.com/watch?v=YE7VzlLtp-4']
 
 # ℹ️ 请参阅 help(yt_dlp.postprocessor.PostProcessor)
 class MyCustomPP(yt_dlp.postprocessor.PostProcessor):
@@ -2080,7 +2076,7 @@ with yt_dlp.YoutubeDL() as ydl:
 ```python
 import yt_dlp
 
-URLS = ['https://www.youtube.com/watch?v=BaW_jenozKc']
+URLS = ['https://www.youtube.com/watch?v=YE7VzlLtp-4']
 
 def format_selector(ctx):
     """ 选择最佳视频和最佳音频，不会导致 mkv。
@@ -2144,8 +2140,6 @@ with yt_dlp.YoutubeDL(ydl_opts) as ydl:
 
 * **多线程片段下载**：并行下载 m3u8/mpd 视频的多个片段。使用 `--concurrent-fragments`（`-N`）选项设置使用的线程数
 
-* **HLS/DASH 使用 Aria2c**：您可以使用 `aria2c` 作为 DASH(mpd) 和 HLS(m3u8) 格式的外部下载器
-
 * **新的和修复的提取器**：添加了许多新的提取器，并修复了许多现有的提取器。请参阅 [更新日志](https://github.com/yt-dlp/yt-dlp/blob/master/Changelog.md) 或 [支持的站点列表](https://github.com/yt-dlp/yt-dlp/blob/master/supportedsites.md)
 
 * **新的 MSO**：Philo、Spectrum、SlingTV、Cablevision、RCN 等
@@ -2176,7 +2170,7 @@ with yt_dlp.YoutubeDL(ydl_opts) as ydl:
 
 yt-dlp 的一些默认选项与 youtube-dl 和 youtube-dlc 不同：
 
-* yt-dlp 仅支持 [Python 3.10+](## "Windows 8")，并且会在更多版本[成为 EOL](https://devguide.python.org/versions/#python-release-cycle)时移除对它们的支持；而 [youtube-dl 仍然支持 Python 2.6+ 和 3.2+](https://github.com/ytdl-org/youtube-dl/issues/30568#issue-1118238743)
+* yt-dlp 仅支持 [Python 3.11+](## "Windows 8")，并且会在更多版本[成为 EOL](https://devguide.python.org/versions/#python-release-cycle)时移除对它们的支持；而 [youtube-dl 仍然支持 Python 2.6+ 和 3.2+](https://github.com/ytdl-org/youtube-dl/issues/30568#issue-1118238743)
 * 选项 `--auto-number`（`-A`）、`--title`（`-t`）和 `--literal`（`-l`）不再起作用。有关详细信息，请参阅 [已删除的选项](#Removed)
 * 不支持将 `avconv` 作为 `ffmpeg` 的替代品
 * yt-dlp 在与 youtube-dl 略有不同的位置存储配置文件。有关正确位置列表，请参阅 [CONFIGURATION](#configuration)
@@ -2200,8 +2194,8 @@ yt-dlp 的一些默认选项与 youtube-dl 和 youtube-dlc 不同：
 * 当 `--embed-subs` 和 `--write-subs` 一起使用时，字幕会写入磁盘并嵌入到媒体文件中。您可以仅使用 `--embed-subs` 嵌入字幕并自动删除单独的文件。有关更多信息，请参阅 [#630 (comment)](https://github.com/yt-dlp/yt-dlp/issues/630#issuecomment-893659460)。可以使用 `--compat-options no-keep-subs` 恢复此设置
 * 如果安装了 `certifi`，则将其用于 SSL 根证书。如果要使用系统证书（例如自签名），请使用 `--compat-options no-certifi`
 * yt-dlp 对文件名中无效字符的清理与 youtube-dl 不同/更智能。您可以使用 `--compat-options filename-sanitization` 恢复到 youtube-dl 的行为
-* ~~yt-dlp 尝试尽可能将外部下载器输出解析为标准进度输出（当前已实现：[aria2c](https://github.com/yt-dlp/yt-dlp/issues/5931)）。您可以使用 `--compat-options no-external-downloader-progress` 获取下载器输出的原始内容~~
-* 2021.09.01 和 2023.01.02 之间的 yt-dlp 版本将 `--match-filters` 应用于嵌套播放列表。这是 [8f18ac](https://github.com/yt-dlp/yt-dlp/commit/8f18aca8717bb0dd49054555af8d386e5eda3a88) 的意外副作用，并在 [d7b460](https://github.com/yt-dlp/yt-dlp/commit/d7b460d0e5fc710950582baed2e3fc616ed98a80) 中修复。使用 `--compat-options playlist-match-filter` 恢复此设置
+* ~~yt-dlp 尝试尽可能将外部下载器输出解析为标准进度输出（当前未实现）。您可以使用 `--compat-options no-external-downloader-progress` 获取下载器输出的原始内容~~
+* 2021.09.01 和 2022.11.11 之间的 yt-dlp 版本将 `--match-filters` 应用于嵌套播放列表。这是 [8f18ac](https://github.com/yt-dlp/yt-dlp/commit/8f18aca8717bb0dd49054555af8d386e5eda3a88) 的意外副作用，并在 [d7b460](https://github.com/yt-dlp/yt-dlp/commit/d7b460d0e5fc710950582baed2e3fc616ed98a80) 中修复。使用 `--compat-options playlist-match-filter` 恢复此设置
 * 2021.11.10 和 2023.06.21 之间的 yt-dlp 版本估计碎片/清单格式的 `filesize_approx` 值。这是为了方便起见在 [f2fe69](https://github.com/yt-dlp/yt-dlp/commit/f2fe69c7b0d208bdb1f6292b4ae92bc1e1a7444a) 中添加的，但由于估计值可能极其不准确，因此在 [0dff8e](https://github.com/yt-dlp/yt-dlp/commit/0dff8e4d1e6e9fb938f4256ea9af7d81f42fd54f) 中恢复。使用 `--compat-options manifest-filesize-approx` 继续提取估计值
 * yt-dlp 使用现代 http 客户端后端，如 `requests`。使用 `--compat-options prefer-legacy-http-handler` 首选传统 http 处理程序（`urllib`）用于标准 http 请求。
 * 子模块 `swfinterp`、`casefold` 已被删除。
@@ -2211,8 +2205,8 @@ yt-dlp 的一些默认选项与 youtube-dl 和 youtube-dlc 不同：
 为了方便起见，可以使用一些兼容选项别名：
 
 * `--compat-options all`：使用所有兼容选项（**不要使用此选项！**）
-* `--compat-options youtube-dl`：与 `--compat-options all,-multistreams,-playlist-match-filter,-manifest-filesize-approx,-allow-unsafe-ext,-prefer-vp9-sort` 相同
-* `--compat-options youtube-dlc`：与 `--compat-options all,-no-live-chat,-no-youtube-channel-redirect,-playlist-match-filter,-manifest-filesize-approx,-allow-unsafe-ext,-prefer-vp9-sort` 相同
+* `--compat-options youtube-dl`：与 `--compat-options all,-multistreams,-playlist-match-filter,-manifest-filesize-approx,-allow-unsafe-ext,-prefer-vp9-sort,-allow-unsafe-exec-expansion` 相同
+* `--compat-options youtube-dlc`：与 `--compat-options all,-no-live-chat,-no-youtube-channel-redirect,-playlist-match-filter,-manifest-filesize-approx,-allow-unsafe-ext,-prefer-vp9-sort,-allow-unsafe-exec-expansion` 相同
 * `--compat-options 2021`：与 `--compat-options 2022,no-certifi,filename-sanitization` 相同
 * `--compat-options 2022`：与 `--compat-options 2023,playlist-match-filter,no-external-downloader-progress,prefer-legacy-http-handler,manifest-filesize-approx` 相同
 * `--compat-options 2023`：与 `--compat-options 2024,prefer-vp9-sort` 相同
@@ -2228,6 +2222,10 @@ yt-dlp 的一些默认选项与 youtube-dl 和 youtube-dlc 不同：
     > :warning: 仅当有效的文件下载因其扩展名被检测为不常见而被拒绝时使用
     >
     > **此选项可以启用远程代码执行！请考虑改为[打开问题](<https://github.com/yt-dlp/yt-dlp/issues/new/choose>)！**
+
+* `--compat-options allow-unsafe-exec-expansion`：`--exec` 选项允许在其命令中使用输出模板语法；但是，出于安全原因，可使用的转换被限制为 `i`/`d`（有符号十进制整数）、`f`（浮点十进制数）和 `q`（shell 引号转义）。2021.04.11 至 2026.03.17（含）的 yt-dlp 版本未应用此限制。此选项会取消该限制
+
+    > :warning: **此选项可以启用远程代码执行！请考虑在 exec 命令模板中为任何字符串值使用 `%()q` 转换。**
 
 ### 已弃用的选项
 
